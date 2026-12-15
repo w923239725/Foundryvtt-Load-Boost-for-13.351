@@ -36,9 +36,7 @@ Re-review upgrades, shared directories, multiple instances and existing TLS conf
 Validate on an independent copy before approved maintenance. Do not remove content, disable game mechanics or reduce visual quality to manufacture gains.
 Timing rows overlap and are not additive guarantees. No reliable complete-world-load baseline was captured for a true no-CDN deployment.
 
-No remote repository, commit, push, Gist or Release was created.
 Independent project-authored code/configuration uses **MIT**; documentation and Babele-derived code retain **CC BY 4.0**,
 to the extent of the owner's licensable rights. Original Babele retains Simone's attribution and the same license;
 external software is not relicensed. See [scope and redistribution](LICENSE.md), [MIT terms](LICENSE-MIT), [CC BY terms](LICENSE)
 and [third-party attribution](THIRD-PARTY-NOTICES.md).
-No-publication/deployment instructions govern the current agent/account workflow, not recipients' lawful redistribution under the applicable MIT or CC BY 4.0 terms.

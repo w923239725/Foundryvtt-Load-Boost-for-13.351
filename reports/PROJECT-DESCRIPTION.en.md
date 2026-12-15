@@ -88,5 +88,5 @@ repeated two-file checks and a complete page reload afterward.
 03 is a disabled-by-default server extension rather than a client mod;04 contains the two Babele patches for a legitimately obtained2.7.5 installation.
 All subprojects have bilingual human/AI instructions and target paths.
 
-Files are local only, not published. This sharing revision received static preparation/privacy checks,
+This sharing revision received static preparation/privacy checks,
 not renewed live validation; recipients must validate independently with authorization.
